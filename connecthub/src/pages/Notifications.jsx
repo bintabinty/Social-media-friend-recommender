@@ -1,0 +1,1 @@
+export default function Notifications({notifications}){return <><h2>Notifications</h2><div className="list-group">{notifications.map(n=><div className="list-group-item" key={n.id}><i className="bi bi-bell me-2 text-primary"/>{n.text}</div>)}</div>{!notifications.length&&<p>No notifications yet.</p>}</>}

@@ -1,0 +1,7 @@
+body { background: var(--bs-tertiary-bg); font-family: system-ui, sans-serif; }
+.card { border-radius: 14px; box-shadow: 0 3px 12px rgba(0,0,0,.04); }
+.side-link { display:block; padding:12px; border-radius:8px; text-decoration:none; color:var(--bs-body-color); }
+.side-link:hover,.side-link.selected { background:var(--bs-primary-bg-subtle); color:var(--bs-primary-text-emphasis); }
+.avatar { width:48px; height:48px; border-radius:50%; background:#dbeafe; color:#1d4ed8; display:grid; place-items:center; font-size:22px; font-weight:700; flex-shrink:0; }
+.post-text { white-space:pre-wrap; overflow-wrap:anywhere; }
+textarea { min-height:100px; }
